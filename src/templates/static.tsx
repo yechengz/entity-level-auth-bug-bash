@@ -98,6 +98,7 @@ const Static: Template<TemplateRenderProps> = ({
       <div className="">
       {offices.map((e) => (
         <>
+          test
           <a key={e} href={`/${e}.html`}>
             {e}
           </a>
